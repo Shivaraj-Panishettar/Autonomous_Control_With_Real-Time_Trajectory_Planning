@@ -1,0 +1,48 @@
+# ROS 2 workspace build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model files (large, should be downloaded separately)
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Data files
+*.bag
+*.db3
+rosbag2_*/
+
+# Environment
+.env
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+

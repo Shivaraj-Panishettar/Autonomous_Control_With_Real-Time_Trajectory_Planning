@@ -1,0 +1,13 @@
+# Python dependencies for object_detection_pkg
+# Install with: pip3 install -r requirements.txt
+
+# Core ML and Computer Vision
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+
+# ROS 2 Python interfaces (if not installed via apt)
+# sensor_msgs_py>=1.0.0  # Usually comes with ROS 2, uncomment if needed
+
